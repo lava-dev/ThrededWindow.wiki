@@ -1,0 +1,3 @@
+This is a helpful solution if you want to dive deeper into multithreading windows using WPF. I hope it helped you understand how to develop Windows in different threads and sort of situation which you need to figure out. You can use it for your own purposes and even bind more complex logic to your window which runs in different threads. You need to use Dispatcher if you want to communicate between these windows. For my apps, I also use this kind solution for showing a busy indicator (progress ring) or for “notification” progress bar.
+ 
+I will be glad to get all of your thoughts and advice to improve this solution, don’t hesitate to describe negative opinions or your own experiences.
